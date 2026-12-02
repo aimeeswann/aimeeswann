@@ -4,152 +4,335 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>No Days Off: Football’s expanding calendar and its impact on player welfare</title>
+    <title>No Days Off | Football's Expanding Calendar</title>
 
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
-            background-color: #151515;
-            color: white;
+            background: #f5f5f2;
+            color: #222;
+            line-height: 1.7;
         }
 
         header {
-            background-color: #e10600;
-            text-align: center;
-            padding: 35px 15px;
-        }
-
-        header h1 {
-            font-size: 40px;
-            margin-bottom: 10px;
-        }
-
-        nav {
-            background-color: #292929;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
+            background: #14251f;
             color: white;
-            text-decoration: none;
-            margin: 15px;
-            font-weight: bold;
+            padding: 20px 8%;
         }
 
-        section {
-            padding: 25px;
-            max-width: 900px;
+        header h2 {
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .hero {
+            background: #14251f;
+            color: white;
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(36px, 6vw, 64px);
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 19px;
+            max-width: 700px;
             margin: auto;
+            color: #d4ded8;
         }
 
-        h2 {
-            color: #ff3838;
+        .article {
+            max-width: 850px;
+            margin: 50px auto;
+            padding: 0 25px;
         }
 
-        .safety-card {
-            background-color: #292929;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 10px;
+        .article h2 {
+            font-size: 29px;
+            margin: 45px 0 15px;
+            color: #14251f;
+        }
+
+        .article p {
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+
+        .visual {
+            background: #e4e9e4;
+            border-left: 5px solid #b54a45;
+            padding: 35px;
+            margin: 35px 0;
+            text-align: center;
+        }
+
+        .visual h3 {
+            margin-bottom: 10px;
+            color: #14251f;
+        }
+
+        .visual p {
+            color: #555;
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .stat {
+            background: #14251f;
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 32px;
+            color: #e6a36c;
+        }
+
+        .stat span {
+            font-size: 14px;
+        }
+
+        .timeline {
+            border-left: 3px solid #b54a45;
+            margin: 30px 0;
+            padding-left: 25px;
+        }
+
+        .timeline-item {
+            margin-bottom: 25px;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: "";
+            position: absolute;
+            left: -33px;
+            top: 8px;
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            background: #b54a45;
+        }
+
+        .timeline-item h3 {
+            color: #14251f;
+            margin-bottom: 5px;
         }
 
         footer {
-            background-color: #e10600;
+            background: #14251f;
+            color: white;
             text-align: center;
-            padding: 15px;
+            padding: 35px 20px;
+            margin-top: 70px;
+        }
+
+        footer p {
+            font-size: 14px;
+            color: #d4ded8;
+        }
+
+        @media (max-width: 600px) {
+            .stat-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 65px 20px;
+            }
+
+            .article h2 {
+                font-size: 25px;
+            }
         }
     </style>
 </head>
 
 <body>
 
-<header>
-    <h1>FORMULA 1 SAFETY</h1>
-    <p>Protecting Drivers at 200+ MPH</p>
-</header>
+    <header>
+        <h2>THE FOOTBALL REPORT</h2>
+    </header>
 
-<nav>
-    <a href="#introduction">Introduction</a>
-    <a href="#features">Safety Features</a>
-    <a href="#history">Safety History</a>
-</nav>
+    <section class="hero">
+        <h1>No Days Off</h1>
+        <p>Football's expanding calendar and its impact on player welfare</p>
+    </section>
 
-<section id="introduction">
-    <h2>Why is Safety Important in F1?</h2>
-    <p>
-        Formula 1 is one of the fastest motorsports in the world.
-        Drivers race at extremely high speeds, which means safety
-        is essential. Over the years, F1 has introduced many
-        improvements to protect drivers, teams and spectators.
-    </p>
-</section>
+    <main class="article">
 
-<section id="features">
-    <h2>Important F1 Safety Features</h2>
-
-    <div class="safety-card">
-        <h3>1. The Halo</h3>
         <p>
-            The Halo is a strong titanium structure above the
-            driver's cockpit. It helps protect the driver's head
-            from flying debris and impacts.
+            More football, more teams and more opportunities to watch
+            the world's best players in action. But as the football
+            calendar continues to expand, are players being given
+            enough time to recover?
         </p>
-    </div>
 
-    <div class="safety-card">
-        <h3>2. The HANS Device</h3>
+        <h2>The Growing Demands of Football</h2>
+
         <p>
-            The Head and Neck Support device helps reduce the risk
-            of serious head and neck injuries during a crash.
+            For supporters, an expanding football calendar may sound
+            like a dream. More competitions mean more fixtures and
+            more opportunities to see the biggest names in the game.
+            For players, however, the growing demands of modern
+            football are raising serious welfare concerns.
         </p>
-    </div>
 
-    <div class="safety-card">
-        <h3>3. Safety Barriers</h3>
         <p>
-            Tracks use barriers designed to absorb or manage
-            impact energy and help protect drivers during accidents.
+            Major international tournaments, alongside increasingly
+            demanding club competitions, leave players with less time
+            to rest and prepare between seasons.
         </p>
-    </div>
 
-    <div class="safety-card">
-        <h3>4. Fireproof Racing Suits</h3>
+        <div class="visual">
+            <h3>International Tournament Recovery Map</h3>
+            <p>
+                Interactive map showing the time available for
+                players to recover and prepare around major tournaments.
+            </p>
+            <!-- Insert your interactive map here -->
+        </div>
+
+        <h2>The International Break: A Break for Whom?</h2>
+
         <p>
-            Drivers wear special fire-resistant clothing, gloves
-            and boots to help protect them from heat and flames.
+            International breaks give national teams the opportunity
+            to compete, but they can also bring further travel,
+            training and match commitments for players already
+            managing demanding club schedules.
         </p>
-    </div>
 
-    <div class="safety-card">
-        <h3>5. The Safety Car</h3>
+        <h2>Cash Grab</h2>
+
         <p>
-            The Safety Car controls the pace of the race when
-            conditions are dangerous, such as after an accident
-            or during poor weather.
+            More teams and competitions create additional fixtures,
+            broadcasting opportunities, sponsorship deals and revenue.
+            But as football expands, players are left facing additional
+            demands on their time and fitness.
         </p>
-    </div>
-</section>
 
-<section id="history">
-    <h2>How Has F1 Safety Changed?</h2>
-    <p>
-        Formula 1 has changed dramatically since its early years.
-        Stronger car structures, better helmets, improved circuits,
-        medical support and new safety technology have helped
-        make the sport safer.
-    </p>
-    <p>
-        Safety continues to improve as engineers and the FIA
-        develop new ways to protect everyone involved in racing.
-    </p>
-</section>
+        <div class="visual">
+            <h3>The Expansion of Football</h3>
+            <p>
+                Competition expansion chart showing the growth
+                of major FIFA and UEFA tournaments.
+            </p>
+            <!-- Insert your competition expansion chart here -->
+        </div>
 
-<footer>
-    <p>Formula 1 Safety Awareness | 2026</p>
-</footer>
+        <h2>The Cost to Players</h2>
+
+        <p>
+            The consequences of a congested calendar extend beyond
+            physical injuries. A demanding schedule can also affect
+            players' mental health, preparation and recovery.
+        </p>
+
+        <p>
+            FIFPRO's workload research highlights the demands placed
+            on elite players, including the number of appearances,
+            minutes played and time between matches.
+        </p>
+
+        <div class="visual">
+            <h3>Off-Season Recovery Across Sport</h3>
+            <p>
+                Compare recovery periods across major professional
+                sports leagues.
+            </p>
+            <!-- Insert your recovery comparison chart here -->
+        </div>
+
+        <h2>Ballon d'Or: Curse or Pattern?</h2>
+
+        <p>
+            Recent Ballon d'Or winners Rodri, Ousmane Dembélé and
+            Harry Kane have experienced significant injury setbacks
+            around periods of major club and international competition.
+            Their experiences raise questions about the demands
+            placed on football's biggest stars.
+        </p>
+
+        <h2>Rodri: A Season Under Pressure</h2>
+
+        <p>
+            Rodri's 2023/24 season offers a closer look at the
+            workload behind the debate. His schedule involved
+            domestic, European and international commitments.
+        </p>
+
+        <div class="stat-grid">
+            <div class="stat">
+                <strong>66</strong>
+                <span>Appearances</span>
+            </div>
+
+            <div class="stat">
+                <strong>6,107</strong>
+                <span>Minutes played</span>
+            </div>
+
+            <div class="stat">
+                <strong>36</strong>
+                <span>Back-to-back appearances</span>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item">
+                <h3>December 2023</h3>
+                <p>Played in eight of Manchester City's nine matches.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>April 2024</h3>
+                <p>Made seven appearances across eight matchday squads.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>June–July 2024</h3>
+                <p>Represented Spain at the European Championship.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>September 2024</h3>
+                <p>Suffered an ACL injury, ruling him out for the remainder of the season.</p>
+            </div>
+        </div>
+
+        <p>
+            Rodri's season illustrates the demands placed on
+            players competing across multiple competitions,
+            and the importance of adequate recovery time.
+        </p>
+
+    </main>
+
+    <footer>
+        <p>Sources: FIFPRO Men’s Player Workload Monitoring Report 2024</p>
+        <p>Football, data and player welfare.</p>
+    </footer>
 
 </body>
 </html>
+
 
